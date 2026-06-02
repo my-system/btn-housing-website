@@ -1,0 +1,222 @@
+[
+  {
+    "file": "assets/images/home/home-hero-perumahan.jpg",
+    "source_original": "pemandangan_jalanan_perumahan_yang_tenang.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/home/home-hero-alt.jpg",
+    "source_original": "lingkungan_perumahan_yang_tenang_dan_rapi.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/home/hero-family-front-house.jpg",
+    "source_original": "a_bright_daytime_exterior_suburban_scene_a_smilin.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/home/overview-gate.jpg",
+    "source_original": "a_wide_daylight_exterior_scene_of_a_modern_gated.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/home/overview-road.jpg",
+    "source_original": "a_wide_sunny_suburban_residential_street_scene_in.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-45-front.jpg",
+    "source_original": "a_realistic_exterior_daytime_photograph_of_a_small.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-front-house-01.jpg",
+    "source_original": "a_bright_clean_daytime_exterior_scene_of_a_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-36-angle.jpg",
+    "source_original": "rumah_minimalis_di_kawasan_pemukiman.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-45-angle.jpg",
+    "source_original": "rumah_modern_di_lingkungan_suburban.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-36-front-alt.jpg",
+    "source_original": "rumah_modern_di_kawasan_suburban.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-45-front-alt.jpg",
+    "source_original": "rumah_modern_dengan_carport_dan_taman.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/house-types/type-36-front.jpg",
+    "source_original": "rumah_modern_minimalis_di_pinggir_kota.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-living-room-01.jpg",
+    "source_original": "ruang_tamu_modern_bernuansa_hangat.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-bedroom-01.jpg",
+    "source_original": "kamar_tidur_minimalis_bergaya_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-bedroom-alt.jpg",
+    "source_original": "kamar_tidur_minimalis_dengan_nuansa_alami.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-kitchen-01.jpg",
+    "source_original": "dapur_minimalis_dengan_pencahayaan_alami.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-kitchen-alt.jpg",
+    "source_original": "dapur_minimalis_modern_dengan_pencahayaan_alami.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-bathroom-01.jpg",
+    "source_original": "kamar_mandi_modern_dengan_nuansa_netral.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-bathroom-alt.jpg",
+    "source_original": "interior_kamar_mandi_bergaya_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-back-area-01.jpg",
+    "source_original": "kamar_cuci_dengan_tanaman_dan_cahaya_alami.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/gallery/gallery-back-area-alt.jpg",
+    "source_original": "halaman_belakang_fungsional_dan_teratur.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/location-aerial.jpg",
+    "source_original": "pemandangan_udara_pemukiman_suburban_yang_tertata.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/location-aerial-alt.jpg",
+    "source_original": "pemandangan_permukiman_suburban_dari_udara.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/location-main-road.jpg",
+    "source_original": "jalan_perumahan_yang_rapi_dan_tenang.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/location-main-road-alt.jpg",
+    "source_original": "jalan_tertata_rapi_menuju_pemukiman.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/google-map-location.png",
+    "source_original": "peta_lingkungan_dengan_ikon_fasilitas.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/location/google-map-location-alt.png",
+    "source_original": "peta_lokasi_perumahan_dengan_ikon.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/siteplan/siteplan-master.png",
+    "source_original": "rencana_tata_letak_kompleks_perumahan_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/siteplan/siteplan-master-alt.png",
+    "source_original": "rencana_tata_kota_hunian_yang_terencana.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/progress/progress-land-clearing.jpg",
+    "source_original": "lahan_terbuka_untuk_pembangunan_di_desa.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/progress/progress-foundation.jpg",
+    "source_original": "pembangunan_rumah_di_lokasi_konstruksi.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/progress/progress-wall.jpg",
+    "source_original": "tengah_pembangunan_di_area_perumahan.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/progress/progress-roof.jpg",
+    "source_original": "pembangunan_perumahan_dengan_pekerja_konstruksi.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/progress/progress-finishing.jpg",
+    "source_original": "pekerjaan_finishing_di_kawasan_perumahan.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/developer/developer-office.jpg",
+    "source_original": "gedung_kantor_modern_dengan_lanskap_hijau.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/developer/developer-team.jpg",
+    "source_original": "tim_kelompok_profesional_di_ruang_kantor.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/testimonials/testimonial-buyer-01.jpg",
+    "source_original": "keluarga_bahagia_di_rumah_baru.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/testimonials/testimonial-buyer-02.jpg",
+    "source_original": "keluarga_bahagia_di_depan_rumah_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/images/testimonials/testimonial-buyer-03.jpg",
+    "source_original": "pasangan_muda_bahagia_di_rumah_baru.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/social-media/og-image.jpg",
+    "source_original": "hunian_nyaman_untuk_keluarga.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/social-media/promo-instagram-square.jpg",
+    "source_original": "promo_rumah_subsidi_btn_modern.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/social-media/promo-whatsapp-banner.jpg",
+    "source_original": "promo_kpr_btn_untuk_keluarga_indonesia.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/social-media/qr-whatsapp-marketing.png",
+    "source_original": "pindai_untuk_pemasaran_whatsapp.png",
+    "status": "generated_individual_asset"
+  },
+  {
+    "file": "assets/social-media/qr-google-maps.png",
+    "source_original": "scan_lokasi_google_maps_sekarang.png",
+    "status": "generated_individual_asset"
+  }
+]
