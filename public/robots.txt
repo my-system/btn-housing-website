@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://btn-housing-website.vercel.app/sitemap.xml

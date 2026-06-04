@@ -10,11 +10,53 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-poppins" });
 
 export const metadata: Metadata = {
-  title: "Graha Asri Residence | Perumahan Subsidi KPR BTN",
-  description: "Perumahan subsidi modern dengan lingkungan tertata, lokasi strategis, dan simulasi KPR BTN.",
+  metadataBase: new URL("https://btn-housing-website.vercel.app"),
+  applicationName: "Graha Asri Residence",
+  title: {
+    default: "Graha Asri Residence | Website Perumahan KPR BTN",
+    template: "%s | Graha Asri Residence"
+  },
+  description: "Website perumahan KPR BTN dengan tipe rumah, siteplan, simulasi cicilan, progress pembangunan, galeri, dan konsultasi marketing.",
+  keywords: [
+    "Graha Asri Residence",
+    "perumahan KPR BTN",
+    "rumah subsidi",
+    "simulasi cicilan rumah",
+    "siteplan perumahan",
+    "website perumahan"
+  ],
+  authors: [{ name: "Yusuf Darwis" }],
+  creator: "Yusuf Darwis",
+  alternates: {
+    canonical: "/"
+  },
+  robots: {
+    index: true,
+    follow: true
+  },
+  icons: {
+    icon: "/favicon.svg"
+  },
   openGraph: {
-    title: "Graha Asri Residence",
-    description: "Hunian nyaman untuk keluarga Indonesia dengan KPR BTN.",
+    type: "website",
+    locale: "id_ID",
+    url: "https://btn-housing-website.vercel.app/",
+    siteName: "Graha Asri Residence",
+    title: "Graha Asri Residence | Website Perumahan KPR BTN",
+    description: "Landing page properti untuk calon pembeli rumah pertama: tipe rumah, KPR BTN, siteplan, lokasi, galeri, progress, dan CTA WhatsApp marketing.",
+    images: [
+      {
+        url: "/assets/social-media/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Preview Graha Asri Residence untuk perumahan KPR BTN"
+      }
+    ]
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Graha Asri Residence | Website Perumahan KPR BTN",
+    description: "Website perumahan KPR BTN dengan tipe rumah, siteplan, simulasi cicilan, progress, galeri, dan konsultasi marketing.",
     images: ["/assets/social-media/og-image.jpg"]
   }
 };
