@@ -7,6 +7,10 @@ import { Container } from "./Container";
 import { SectionTitle } from "./SectionTitle";
 
 const defaults = { "Type 36/72": 166000000, "Type 45/90": 250000000 };
+const toSafeNumber = (value: string, fallback = 0) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? Math.max(parsed, 0) : fallback;
+};
 
 export function KprSimulationSection() {
   const [type, setType] = useState("Type 36/72");
@@ -14,15 +18,17 @@ export function KprSimulationSection() {
   const [dp, setDp] = useState(10000000);
   const [tenor, setTenor] = useState(15);
   const [rate, setRate] = useState(5);
-  const installment = useMemo(() => {
-    const principal = Math.max(price - dp, 0);
-    const monthlyRate = rate / 100 / 12;
-    const months = tenor * 12;
-    if (!principal || !months) return 0;
-    if (!monthlyRate) return principal / months;
-    return principal * (monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1);
-  }, [price, dp, tenor, rate]);
+  const sanitizedRate = Math.min(Math.max(rate, 0), 15);
   const principal = Math.max(price - dp, 0);
+  const isDpTooHigh = dp > price;
+  const installment = useMemo(() => {
+    const principalValue = Math.max(price - dp, 0);
+    const monthlyRate = sanitizedRate / 100 / 12;
+    const months = tenor * 12;
+    if (!principalValue || !months) return 0;
+    if (!monthlyRate) return principalValue / months;
+    return principalValue * (monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1);
+  }, [price, dp, tenor, sanitizedRate]);
   const simulationMessage = encodeURIComponent(
     `Halo, saya ingin konsultasi simulasi KPR Graha Asri Residence.
 
@@ -31,7 +37,7 @@ Harga: Rp ${price.toLocaleString("id-ID")}
 DP: Rp ${dp.toLocaleString("id-ID")}
 Plafon: Rp ${principal.toLocaleString("id-ID")}
 Tenor: ${tenor} tahun
-Bunga estimasi: ${rate}%
+Bunga estimasi: ${sanitizedRate}%
 Estimasi cicilan: Rp ${Math.round(installment || 0).toLocaleString("id-ID")} per bulan`
   );
 
@@ -56,15 +62,16 @@ Estimasi cicilan: Rp ${Math.round(installment || 0).toLocaleString("id-ID")} per
               </select>
             </label>
             <label className="grid gap-2 text-sm font-semibold text-slate-700">Bunga Estimasi (%)
-              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={rate} min={1} max={15} step={0.1} onChange={(e) => setRate(Number(e.target.value))} />
+              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={rate} min={0} max={15} step={0.1} inputMode="decimal" onChange={(e) => setRate(toSafeNumber(e.target.value, 5))} />
             </label>
             <label className="grid gap-2 text-sm font-semibold text-slate-700">Harga Rumah
-              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={price} onChange={(e) => setPrice(Number(e.target.value))} />
+              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={price} min={0} step={1000000} inputMode="numeric" onChange={(e) => setPrice(toSafeNumber(e.target.value, defaults[type as keyof typeof defaults]))} />
             </label>
             <label className="grid gap-2 text-sm font-semibold text-slate-700 sm:col-span-2">DP
-              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={dp} onChange={(e) => setDp(Number(e.target.value))} />
+              <input className="rounded-xl border border-slate-200 px-4 py-3" type="number" value={dp} min={0} step={1000000} inputMode="numeric" onChange={(e) => setDp(toSafeNumber(e.target.value))} />
             </label>
           </div>
+          {isDpTooHigh ? <p className="mt-3 rounded-xl bg-accent/25 px-4 py-3 text-sm font-semibold text-deep">DP lebih besar dari harga rumah, sehingga plafon pinjaman dihitung Rp 0.</p> : null}
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
             {[
               ["Harga", price],
