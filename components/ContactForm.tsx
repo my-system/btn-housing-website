@@ -35,11 +35,11 @@ Pesan: ${message || "-"}`
       <h2 className="font-heading text-2xl font-bold text-deep">Form Kontak</h2>
       <label className="grid gap-2 text-sm font-semibold text-slate-700" htmlFor="contact-name">
         Nama lengkap
-        <input id="contact-name" name="name" className="rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="Contoh: Budi Santoso" autoComplete="name" value={name} onChange={(event) => setName(event.target.value)} />
+        <input id="contact-name" name="name" className="rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="Contoh: Budi Santoso" autoComplete="name" value={name} onChange={(event) => setName(event.target.value)} required />
       </label>
       <label className="grid gap-2 text-sm font-semibold text-slate-700" htmlFor="contact-phone">
         Nomor WhatsApp
-        <input id="contact-phone" name="phone" className="rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="Contoh: 0812 3456 7890" autoComplete="tel" inputMode="tel" value={phone} onChange={(event) => setPhone(event.target.value)} />
+        <input id="contact-phone" name="phone" className="rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="Contoh: 0812 3456 7890" autoComplete="tel" inputMode="tel" value={phone} onChange={(event) => setPhone(event.target.value)} required />
       </label>
       <label className="grid gap-2 text-sm font-semibold text-slate-700" htmlFor="contact-interest">
         Minat konsultasi

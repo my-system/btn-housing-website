@@ -35,12 +35,12 @@ export function Navbar() {
         <a href={whatsappLink} className="hidden items-center gap-2 rounded-xl bg-whatsapp px-4 py-3 text-sm font-bold text-white transition hover:bg-[#1fb85a] lg:inline-flex">
           <MessageCircle size={18} /> Hubungi Marketing
         </a>
-        <button aria-label="Buka menu" className={`grid size-11 place-items-center rounded-xl lg:hidden ${scrolled || open ? "bg-soft text-deep" : "bg-white/20 text-white"}`} onClick={() => setOpen((value) => !value)}>
+        <button type="button" aria-label={open ? "Tutup menu" : "Buka menu"} aria-expanded={open} aria-controls="mobile-navigation" className={`grid size-11 place-items-center rounded-xl lg:hidden ${scrolled || open ? "bg-soft text-deep" : "bg-white/20 text-white"}`} onClick={() => setOpen((value) => !value)}>
           {open ? <X /> : <Menu />}
         </button>
       </nav>
       {open ? (
-        <div className="border-t border-slate-100 bg-white px-4 pb-5 shadow-soft lg:hidden">
+        <div id="mobile-navigation" className="border-t border-slate-100 bg-white px-4 pb-5 shadow-soft lg:hidden">
           <div className="mx-auto grid max-w-7xl gap-1 pt-3">
             {navItems.map((item) => (
               <Link key={item.href} href={item.href} className="rounded-xl px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-soft" onClick={() => setOpen(false)}>

@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { FaqSection } from "@/components/FaqSection";
 import { KprSimulationSection } from "@/components/KprSimulationSection";
 import { PageHero } from "@/components/PageHero";
 import { kprSteps } from "@/lib/data";
+
+export const metadata: Metadata = {
+  title: "KPR BTN",
+  description: "Informasi KPR BTN Graha Asri Residence, syarat dokumen, tahapan pengajuan, dan kalkulator estimasi cicilan."
+};
 
 export default function KprBtnPage() {
   const documents = ["KTP dan KK", "NPWP", "Slip gaji atau surat keterangan usaha", "Rekening koran", "Surat nikah jika sudah menikah", "Dokumen tambahan sesuai permintaan bank"];

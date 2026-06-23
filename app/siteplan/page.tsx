@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { SiteplanSection } from "@/components/SiteplanSection";
 import { FinalCtaSection } from "@/components/FinalCtaSection";
+
+export const metadata: Metadata = {
+  title: "Siteplan",
+  description: "Siteplan Graha Asri Residence dengan legenda status unit tersedia, booking, dan terjual."
+};
 
 export default function SiteplanPage() {
   return (

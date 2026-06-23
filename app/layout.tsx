@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { MobileBottomCta } from "@/components/MobileBottomCta";
+import { JsonLd } from "@/components/JsonLd";
 import { siteConfig } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -59,18 +60,44 @@ export const metadata: Metadata = {
     title: siteConfig.title,
     description: siteConfig.description,
     images: ["/assets/social-media/og-image.jpg"]
-  }
+  },
+  manifest: "/manifest.webmanifest"
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0057A8",
+  colorScheme: "light"
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="id">
       <body className={`${inter.variable} ${poppins.variable} bg-white font-body text-text antialiased`}>
+        <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-xl focus:bg-accent focus:px-4 focus:py-3 focus:text-sm focus:font-bold focus:text-deep">
+          Lewati ke konten utama
+        </a>
         <Navbar />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer />
         <FloatingWhatsApp />
         <MobileBottomCta />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "RealEstateAgent",
+            name: siteConfig.name,
+            url: siteConfig.url,
+            image: `${siteConfig.url}/assets/social-media/og-image.jpg`,
+            telephone: "+62 812-3456-7890",
+            email: "marketing@grahaasri.id",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Jl. Perumahan Asri",
+              addressCountry: "ID"
+            },
+            areaServed: "Indonesia"
+          }}
+        />
       </body>
     </html>
   );

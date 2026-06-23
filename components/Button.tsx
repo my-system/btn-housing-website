@@ -19,7 +19,7 @@ export function Button({ href, children, variant = "primary", className = "" }: 
   if (href) {
     if (href.startsWith("http")) {
       return (
-        <a className={classes} href={href}>
+        <a className={classes} href={href} rel="noopener noreferrer">
           {children}
         </a>
       );
@@ -30,5 +30,5 @@ export function Button({ href, children, variant = "primary", className = "" }: 
       </Link>
     );
   }
-  return <button className={classes}>{children}</button>;
+  return <button type="button" className={classes}>{children}</button>;
 }

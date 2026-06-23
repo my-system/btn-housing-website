@@ -1,8 +1,14 @@
 import Image from "next/image";
+import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { LocationSection } from "@/components/LocationSection";
 import { PageHero } from "@/components/PageHero";
 import { nearbyPlaces } from "@/lib/data";
+
+export const metadata: Metadata = {
+  title: "Lokasi",
+  description: "Detail lokasi Graha Asri Residence, peta, akses jalan, fasilitas sekitar, dan QR Google Maps."
+};
 
 export default function LokasiPage() {
   return (

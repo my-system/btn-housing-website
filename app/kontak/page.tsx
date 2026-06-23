@@ -1,8 +1,14 @@
 import Image from "next/image";
+import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { Container } from "@/components/Container";
 import { PageHero } from "@/components/PageHero";
+
+export const metadata: Metadata = {
+  title: "Kontak Marketing",
+  description: "Hubungi marketing Graha Asri Residence melalui form WhatsApp, QR WhatsApp, QR Google Maps, email, dan telepon."
+};
 
 export default function KontakPage() {
   return (

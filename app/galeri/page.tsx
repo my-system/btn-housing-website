@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { GallerySection } from "@/components/GallerySection";
 import { PageHero } from "@/components/PageHero";
+
+export const metadata: Metadata = {
+  title: "Galeri",
+  description: "Galeri foto Graha Asri Residence meliputi eksterior, interior, lingkungan, dan progress pembangunan."
+};
 
 export default function GaleriPage() {
   return (
