@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { Container } from "@/components/Container";
+import { FinalCtaSection } from "@/components/FinalCtaSection";
 import { LocationSection } from "@/components/LocationSection";
 import { PageHero } from "@/components/PageHero";
 import { nearbyPlaces } from "@/lib/data";
@@ -31,6 +32,7 @@ export default function LokasiPage() {
           </div>
         </Container>
       </section>
+      <FinalCtaSection />
     </>
   );
 }

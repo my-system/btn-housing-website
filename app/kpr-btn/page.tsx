@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { FaqSection } from "@/components/FaqSection";
+import { FinalCtaSection } from "@/components/FinalCtaSection";
 import { KprSimulationSection } from "@/components/KprSimulationSection";
 import { PageHero } from "@/components/PageHero";
 import { kprSteps } from "@/lib/data";
@@ -36,6 +37,7 @@ export default function KprBtnPage() {
       </section>
       <KprSimulationSection />
       <FaqSection />
+      <FinalCtaSection />
     </>
   );
 }
