@@ -27,7 +27,7 @@ export function GallerySection({ filterable = false }: { filterable?: boolean })
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {images.map((image) => (
             <button key={image.src} className="group relative h-72 overflow-hidden rounded-2xl bg-white text-left shadow-sm" onClick={() => setSelected(image)}>
-              <Image src={image.src} alt={image.title} fill className="object-cover transition duration-500 group-hover:scale-105" />
+              <Image src={image.src} alt={image.title} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" />
               <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-deep/85 to-transparent p-5 font-heading text-lg font-bold text-white">{image.title}</span>
             </button>
           ))}

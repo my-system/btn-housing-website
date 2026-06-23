@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Calculator, MessageCircle } from "lucide-react";
-import { houseTypes, whatsappLink } from "@/lib/data";
+import { houseTypes, whatsappBaseLink } from "@/lib/data";
 import { Container } from "./Container";
 import { SectionTitle } from "./SectionTitle";
 
@@ -18,10 +18,22 @@ export function KprSimulationSection() {
     const principal = Math.max(price - dp, 0);
     const monthlyRate = rate / 100 / 12;
     const months = tenor * 12;
+    if (!principal || !months) return 0;
+    if (!monthlyRate) return principal / months;
     return principal * (monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1);
   }, [price, dp, tenor, rate]);
   const principal = Math.max(price - dp, 0);
-  const simulationMessage = `Halo, saya ingin konsultasi simulasi KPR Graha Asri Residence.%0A%0ATipe: ${type}%0AHarga: Rp ${price.toLocaleString("id-ID")}%0ADP: Rp ${dp.toLocaleString("id-ID")}%0APlafon: Rp ${principal.toLocaleString("id-ID")}%0ATenor: ${tenor} tahun%0AEstimasi cicilan: Rp ${Math.round(installment || 0).toLocaleString("id-ID")} per bulan`;
+  const simulationMessage = encodeURIComponent(
+    `Halo, saya ingin konsultasi simulasi KPR Graha Asri Residence.
+
+Tipe: ${type}
+Harga: Rp ${price.toLocaleString("id-ID")}
+DP: Rp ${dp.toLocaleString("id-ID")}
+Plafon: Rp ${principal.toLocaleString("id-ID")}
+Tenor: ${tenor} tahun
+Bunga estimasi: ${rate}%
+Estimasi cicilan: Rp ${Math.round(installment || 0).toLocaleString("id-ID")} per bulan`
+  );
 
   return (
     <section id="kpr" className="section-pad bg-soft">
@@ -60,16 +72,16 @@ export function KprSimulationSection() {
               ["Plafon", principal]
             ].map(([label, value]) => (
               <div key={label} className="rounded-xl bg-light p-4">
-                <p className="text-xs font-bold uppercase tracking-[0.12em] text-slate-500">{label}</p>
+                <p className="text-xs font-bold uppercase text-slate-500">{label}</p>
                 <p className="mt-1 font-heading text-lg font-bold text-deep">Rp {Number(value).toLocaleString("id-ID")}</p>
               </div>
             ))}
           </div>
-          <div className="mt-6 rounded-2xl bg-deep p-6 text-white">
+          <div className="mt-6 rounded-2xl bg-deep p-6 text-white" aria-live="polite">
             <p className="text-sm text-white/70">Estimasi cicilan per bulan</p>
             <p className="mt-2 font-heading text-3xl font-bold">Rp {Math.round(installment || 0).toLocaleString("id-ID")}</p>
           </div>
-          <a href={`${whatsappLink.split("?")[0]}?text=${simulationMessage}`} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-whatsapp px-5 py-3 text-sm font-bold text-white transition hover:bg-[#1fb85a]">
+          <a href={`${whatsappBaseLink}?text=${simulationMessage}`} className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-whatsapp px-5 py-3 text-sm font-bold text-white transition hover:bg-[#1fb85a]">
             <MessageCircle size={18} /> Kirim Simulasi ke Marketing
           </a>
         </div>

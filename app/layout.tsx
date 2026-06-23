@@ -5,18 +5,19 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { MobileBottomCta } from "@/components/MobileBottomCta";
+import { siteConfig } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-poppins" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://btn-housing-website.vercel.app"),
-  applicationName: "Graha Asri Residence",
+  metadataBase: new URL(siteConfig.url),
+  applicationName: siteConfig.name,
   title: {
-    default: "Graha Asri Residence | Website Perumahan KPR BTN",
-    template: "%s | Graha Asri Residence"
+    default: siteConfig.title,
+    template: `%s | ${siteConfig.name}`
   },
-  description: "Website perumahan KPR BTN dengan tipe rumah, siteplan, simulasi cicilan, progress pembangunan, galeri, dan konsultasi marketing.",
+  description: siteConfig.description,
   keywords: [
     "Graha Asri Residence",
     "perumahan KPR BTN",
@@ -40,10 +41,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://btn-housing-website.vercel.app/",
-    siteName: "Graha Asri Residence",
-    title: "Graha Asri Residence | Website Perumahan KPR BTN",
-    description: "Landing page properti untuk calon pembeli rumah pertama: tipe rumah, KPR BTN, siteplan, lokasi, galeri, progress, dan CTA WhatsApp marketing.",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    title: siteConfig.title,
+    description: siteConfig.description,
     images: [
       {
         url: "/assets/social-media/og-image.jpg",
@@ -55,8 +56,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Graha Asri Residence | Website Perumahan KPR BTN",
-    description: "Website perumahan KPR BTN dengan tipe rumah, siteplan, simulasi cicilan, progress, galeri, dan konsultasi marketing.",
+    title: siteConfig.title,
+    description: siteConfig.description,
     images: ["/assets/social-media/og-image.jpg"]
   }
 };

@@ -1,7 +1,8 @@
-import { Banknote, Building2, CalendarCheck, Car, CheckCircle2, Clock, FileCheck, Handshake, Home, KeyRound, MapPin, ShieldCheck, Sparkles, Trees, Users } from "lucide-react";
+import { Banknote, Building2, CalendarCheck, Car, CheckCircle2, Clock, FileCheck, Handshake, Home, KeyRound, MapPin, ShieldCheck, Trees, Users } from "lucide-react";
 
 export const whatsappNumber = "6281234567890";
-export const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Halo, saya ingin konsultasi tentang Graha Asri Residence.")}`;
+export const whatsappBaseLink = `https://wa.me/${whatsappNumber}`;
+export const whatsappLink = `${whatsappBaseLink}?text=${encodeURIComponent("Halo, saya ingin konsultasi tentang Graha Asri Residence.")}`;
 
 export const navItems = [
   { label: "Home", href: "/" },

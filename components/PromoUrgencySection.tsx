@@ -9,7 +9,7 @@ export function PromoUrgencySection() {
     <section className="bg-light py-10">
       <Container>
         <div className="relative overflow-hidden rounded-2xl bg-deep p-6 text-white shadow-soft md:p-8">
-          <Image src="/assets/social-media/promo-whatsapp-banner.jpg" alt="Promo booking Graha Asri" fill className="object-cover opacity-24" />
+          <Image src="/assets/social-media/promo-whatsapp-banner.jpg" alt="Promo booking Graha Asri" fill sizes="100vw" className="object-cover opacity-24" />
           <div className="absolute inset-0 bg-gradient-to-r from-deep via-deep/88 to-primary/50" />
           <div className="relative grid items-center gap-7 lg:grid-cols-[1fr_auto]">
             <div>

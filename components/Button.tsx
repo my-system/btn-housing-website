@@ -17,6 +17,13 @@ const variants = {
 export function Button({ href, children, variant = "primary", className = "" }: ButtonProps) {
   const classes = `inline-flex min-h-11 items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold transition ${variants[variant]} ${className}`;
   if (href) {
+    if (href.startsWith("http")) {
+      return (
+        <a className={classes} href={href}>
+          {children}
+        </a>
+      );
+    }
     return (
       <Link className={classes} href={href}>
         {children}

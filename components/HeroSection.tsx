@@ -7,8 +7,8 @@ import { heroHighlights, whatsappLink } from "@/lib/data";
 export function HeroSection() {
   return (
     <section id="home" className="relative min-h-[760px] overflow-hidden pt-20 text-white">
-      <Image src="/assets/images/home/home-hero-perumahan.jpg" alt="Perumahan Graha Asri Residence" fill priority className="hidden object-cover md:block" />
-      <Image src="/assets/images/home/home-hero-alt.jpg" alt="Rumah subsidi Graha Asri Residence" fill priority className="object-cover md:hidden" />
+      <Image src="/assets/images/home/home-hero-perumahan.jpg" alt="Perumahan Graha Asri Residence" fill priority sizes="100vw" className="hidden object-cover md:block" />
+      <Image src="/assets/images/home/home-hero-alt.jpg" alt="Rumah subsidi Graha Asri Residence" fill priority sizes="100vw" className="object-cover md:hidden" />
       <div className="absolute inset-0 bg-gradient-to-r from-deep/90 via-deep/65 to-primary/20" />
       <Container className="relative grid min-h-[680px] items-center">
         <div className="max-w-3xl py-16">
@@ -22,7 +22,7 @@ export function HeroSection() {
           <div className="mt-7 grid max-w-2xl gap-3 sm:grid-cols-3">
             {heroHighlights.map((item) => (
               <div key={item.label} className="rounded-2xl bg-white/14 p-4 backdrop-blur">
-                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-white/65">{item.label}</p>
+                <p className="text-xs font-semibold uppercase text-white/65">{item.label}</p>
                 <p className="mt-1 font-heading text-lg font-bold">{item.value}</p>
               </div>
             ))}

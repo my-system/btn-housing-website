@@ -12,7 +12,11 @@ export function TestimonialsSection() {
           {testimonials.map((item) => (
             <article key={item.name} className="rounded-2xl bg-light p-6 shadow-sm">
               <Image src={item.image} alt={item.name} width={120} height={120} className="size-16 rounded-full object-cover" />
-              <p className="mt-5 leading-7 text-slate-600">"{item.quote}"</p>
+              <p className="mt-5 leading-7 text-slate-600">
+                <span aria-hidden="true">&ldquo;</span>
+                {item.quote}
+                <span aria-hidden="true">&rdquo;</span>
+              </p>
               <h3 className="mt-5 font-heading font-bold text-deep">{item.name}</h3>
               <p className="text-sm text-primary">{item.role}</p>
             </article>

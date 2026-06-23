@@ -7,7 +7,7 @@ import { Container } from "./Container";
 export function FinalCtaSection() {
   return (
     <section className="relative overflow-hidden py-20 text-white">
-      <Image src="/assets/social-media/promo-whatsapp-banner.jpg" alt="Promo konsultasi WhatsApp" fill className="object-cover" />
+      <Image src="/assets/social-media/promo-whatsapp-banner.jpg" alt="Promo konsultasi WhatsApp" fill sizes="100vw" className="object-cover" />
       <div className="absolute inset-0 bg-gradient-to-r from-deep/95 via-primary/80 to-deep/45" />
       <Container className="relative">
         <div className="max-w-2xl">
