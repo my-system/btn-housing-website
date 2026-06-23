@@ -23,8 +23,8 @@ export default function KontakPage() {
               <h2 className="font-heading text-2xl font-bold text-deep">Marketing Office</h2>
               <div className="mt-5 space-y-3 text-slate-600">
                 <p className="flex gap-3"><MapPin className="text-primary" /> {siteConfig.contact.address}</p>
-                <p className="flex gap-3"><Phone className="text-primary" /> {siteConfig.contact.phone}</p>
-                <p className="flex gap-3"><Mail className="text-primary" /> {siteConfig.contact.email}</p>
+                <a className="flex gap-3 transition hover:text-primary" href={siteConfig.contact.phoneHref}><Phone className="text-primary" /> {siteConfig.contact.phone}</a>
+                <a className="flex gap-3 transition hover:text-primary" href={siteConfig.contact.emailHref}><Mail className="text-primary" /> {siteConfig.contact.email}</a>
               </div>
             </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">

@@ -7,7 +7,9 @@ export const siteConfig = {
     address: "Jl. Perumahan Asri, Indonesia",
     streetAddress: "Jl. Perumahan Asri",
     phone: "+62 812-3456-7890",
+    phoneHref: "tel:+6281234567890",
     email: "marketing@grahaasri.id",
+    emailHref: "mailto:marketing@grahaasri.id",
     hours: "Senin-Sabtu, 08.00-17.00 WIB"
   }
 };

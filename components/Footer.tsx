@@ -21,7 +21,7 @@ export function Footer() {
           <div className="space-y-3 text-sm text-white/75">
             <p className="flex gap-3"><MapPin size={18} /> {siteConfig.contact.address}</p>
             <a className="flex gap-3 hover:text-white" href={whatsappLink}><Phone size={18} /> {siteConfig.contact.phone}</a>
-            <p className="flex gap-3"><Mail size={18} /> {siteConfig.contact.email}</p>
+            <a className="flex gap-3 hover:text-white" href={siteConfig.contact.emailHref}><Mail size={18} /> {siteConfig.contact.email}</a>
             <p>{siteConfig.contact.hours}</p>
           </div>
         </div>
