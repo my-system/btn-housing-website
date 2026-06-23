@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { MobileBottomCta } from "@/components/MobileBottomCta";
 import { JsonLd } from "@/components/JsonLd";
+import { faqs } from "@/lib/data";
 import { siteConfig } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
@@ -88,14 +89,28 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             name: siteConfig.name,
             url: siteConfig.url,
             image: `${siteConfig.url}/assets/social-media/og-image.jpg`,
-            telephone: "+62 812-3456-7890",
-            email: "marketing@grahaasri.id",
+            telephone: siteConfig.contact.phone,
+            email: siteConfig.contact.email,
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Jl. Perumahan Asri",
+              streetAddress: siteConfig.contact.streetAddress,
               addressCountry: "ID"
             },
             areaServed: "Indonesia"
+          }}
+        />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map(([question, answer]) => ({
+              "@type": "Question",
+              name: question,
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: answer
+              }
+            }))
           }}
         />
       </body>

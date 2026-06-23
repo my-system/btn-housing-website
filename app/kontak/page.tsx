@@ -4,6 +4,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import { Container } from "@/components/Container";
 import { PageHero } from "@/components/PageHero";
+import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Kontak Marketing",
@@ -21,9 +22,9 @@ export default function KontakPage() {
             <div className="rounded-2xl bg-white p-6 shadow-soft">
               <h2 className="font-heading text-2xl font-bold text-deep">Marketing Office</h2>
               <div className="mt-5 space-y-3 text-slate-600">
-                <p className="flex gap-3"><MapPin className="text-primary" /> Jl. Perumahan Asri, Indonesia</p>
-                <p className="flex gap-3"><Phone className="text-primary" /> +62 812-3456-7890</p>
-                <p className="flex gap-3"><Mail className="text-primary" /> marketing@grahaasri.id</p>
+                <p className="flex gap-3"><MapPin className="text-primary" /> {siteConfig.contact.address}</p>
+                <p className="flex gap-3"><Phone className="text-primary" /> {siteConfig.contact.phone}</p>
+                <p className="flex gap-3"><Mail className="text-primary" /> {siteConfig.contact.email}</p>
               </div>
             </div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
