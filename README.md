@@ -30,7 +30,9 @@ NEXT_PUBLIC_SITE_URL=https://domain-anda.com
 ```bash
 npm run dev
 npm run lint
+npm run typecheck
 npm run build
+npm run check
 npm run start
 ```
 
