@@ -52,3 +52,7 @@ npm run start
 Nomor WhatsApp, harga, dan status unit dapat diedit dari `lib/data.ts`.
 
 URL produksi dan metadata utama dapat diedit dari `lib/site.ts`, atau melalui environment variable `NEXT_PUBLIC_SITE_URL`.
+
+## Security Notes
+
+`npm audit` dapat melaporkan advisory PostCSS dari dependency internal Next.js. Jangan jalankan `npm audit fix --force` tanpa review, karena pada saat audit terakhir perintah tersebut menyarankan downgrade breaking ke Next 9. Gunakan `npm run check` sebagai quality gate dan upgrade Next secara normal saat patch aman tersedia.
