@@ -6,6 +6,7 @@ export const whatsappLink = `${whatsappBaseLink}?text=${encodeURIComponent("Halo
 
 export const navItems = [
   { label: "Home", href: "/" },
+  { label: "Studio", href: "/studio" },
   { label: "Tipe Rumah", href: "/tipe-rumah" },
   { label: "Lokasi", href: "/lokasi" },
   { label: "Siteplan", href: "/siteplan" },
